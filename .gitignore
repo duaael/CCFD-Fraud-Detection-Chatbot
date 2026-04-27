@@ -1,0 +1,25 @@
+# Data (too large for Git)
+data/*.csv
+data/*.parquet
+!data/README.md
+
+# Models (optional: use Git LFS if needed)
+models/*.pkl
+models/*.bin
+!models/.gitkeep
+
+# Kaggle/Local artifacts
+.kaggle/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
+
+# Environment
+venv/
+.env
+*.ipynb_checkpoints
+
+# Large outputs
+transcripts/*.json
+!transcripts/.gitkeep
